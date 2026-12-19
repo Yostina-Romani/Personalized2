@@ -1,0 +1,3 @@
+algorithm,frequent_itemsets,rules,avg_time_sec
+apriori,142,387,0.02076
+fpgrowth,142,387,0.02753
