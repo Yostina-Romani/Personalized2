@@ -1,0 +1,31 @@
+course_id,course_name,category,level,prerequisite,learning_styles
+101,Python Basics,Programming,Beginner,,Video|Reading|Practical Projects
+102,Python Advanced,Programming,Intermediate,Python Basics,Video|Reading|Practical Projects
+103,Object Oriented Programming,Programming,Intermediate,Python Basics,Video|Reading|Practical Projects
+104,Data Structures,Programming,Intermediate,Python Basics,Video|Reading|Interactive Exercises
+105,Algorithms,Programming,Advanced,Data Structures,Video|Reading|Interactive Exercises
+106,HTML and CSS,Web Development,Beginner,,Video|Practical Projects
+107,JavaScript,Web Development,Beginner,HTML and CSS,Video|Reading|Practical Projects
+108,React Development,Web Development,Advanced,JavaScript,Video|Practical Projects
+109,Django Development,Web Development,Intermediate,Python Basics,Video|Reading|Practical Projects
+110,REST API Development,Web Development,Intermediate,Python Basics,Video|Reading|Practical Projects
+111,Database Fundamentals,Database,Beginner,,Video|Reading|Practical Projects
+112,SQL Advanced,Database,Intermediate,Database Fundamentals,Video|Reading|Interactive Exercises
+113,MongoDB,Database,Intermediate,Database Fundamentals,Video|Reading|Practical Projects
+114,Statistics,Data Science,Beginner,,Video|Reading|Interactive Exercises
+115,Data Analysis with Python,Data Science,Intermediate,Python Basics,Video|Reading|Practical Projects
+116,Data Visualization,Data Science,Intermediate,Data Analysis with Python,Video|Practical Projects
+117,Machine Learning,Data Science,Advanced,Statistics,Video|Reading|Practical Projects
+118,Deep Learning,Artificial Intelligence,Advanced,Machine Learning,Video|Reading|Practical Projects
+119,Natural Language Processing,Artificial Intelligence,Advanced,Machine Learning,Video|Reading|Practical Projects
+120,Computer Vision,Artificial Intelligence,Advanced,Machine Learning,Video|Practical Projects
+121,Artificial Intelligence Basics,Artificial Intelligence,Beginner,Python Basics,Video|Reading|Interactive Exercises
+122,Networking Fundamentals,Cybersecurity,Beginner,,Video|Reading|Interactive Exercises
+123,Linux Fundamentals,Cybersecurity,Beginner,,Video|Reading|Practical Projects
+124,Network Security,Cybersecurity,Intermediate,Networking Fundamentals,Video|Reading|Practical Projects
+125,Ethical Hacking,Cybersecurity,Advanced,Network Security,Video|Practical Projects
+126,Cryptography,Cybersecurity,Advanced,Network Security,Video|Reading|Interactive Exercises
+127,Mobile Development Basics,Mobile Development,Beginner,,Video|Practical Projects
+128,Flutter Development,Mobile Development,Intermediate,Mobile Development Basics,Video|Practical Projects
+129,Firebase,Mobile Development,Intermediate,Mobile Development Basics,Video|Reading|Practical Projects
+130,Mobile App Deployment,Mobile Development,Advanced,Flutter Development,Video|Practical Projects

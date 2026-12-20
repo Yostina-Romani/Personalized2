@@ -37,7 +37,7 @@ courses = [
     (124, "Network Security", "Cybersecurity", "Intermediate", "Networking Fundamentals"),
     (125, "Ethical Hacking", "Cybersecurity", "Advanced", "Network Security"),
     (126, "Cryptography", "Cybersecurity", "Advanced", "Network Security"),
-    (127, "Mobile Development Basics", "Mobile Development", "Beginner", "None"),
+    (127, "Mobile Development Basics", "Mobile Development", "Beginner", "Python Basics"),
     (128, "Flutter Development", "Mobile Development", "Intermediate", "Mobile Development Basics"),
     (129, "Firebase", "Mobile Development", "Intermediate", "Mobile Development Basics"),
     (130, "Mobile App Deployment", "Mobile Development", "Advanced", "Flutter Development"),

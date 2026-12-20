@@ -1,0 +1,31 @@
+course_id,course_name,category,level,prerequisite,learning_styles,category_Artificial Intelligence,category_Cybersecurity,category_Data Science,category_Database,category_Mobile Development,category_Programming,category_Web Development,level_Advanced,level_Beginner,level_Intermediate
+101,Python Basics,Programming,Beginner,,Video|Reading|Practical Projects,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0
+102,Python Advanced,Programming,Intermediate,Python Basics,Video|Reading|Practical Projects,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+103,Object Oriented Programming,Programming,Intermediate,Python Basics,Video|Reading|Practical Projects,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+104,Data Structures,Programming,Intermediate,Python Basics,Video|Reading|Interactive Exercises,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+105,Algorithms,Programming,Advanced,Data Structures,Video|Reading|Interactive Exercises,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0
+106,HTML and CSS,Web Development,Beginner,,Video|Practical Projects,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0
+107,JavaScript,Web Development,Beginner,HTML and CSS,Video|Reading|Practical Projects,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0
+108,React Development,Web Development,Advanced,JavaScript,Video|Practical Projects,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0
+109,Django Development,Web Development,Intermediate,Python Basics,Video|Reading|Practical Projects,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+110,REST API Development,Web Development,Intermediate,Python Basics,Video|Reading|Practical Projects,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+111,Database Fundamentals,Database,Beginner,,Video|Reading|Practical Projects,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0
+112,SQL Advanced,Database,Intermediate,Database Fundamentals,Video|Reading|Interactive Exercises,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+113,MongoDB,Database,Intermediate,Database Fundamentals,Video|Reading|Practical Projects,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+114,Statistics,Data Science,Beginner,,Video|Reading|Interactive Exercises,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+115,Data Analysis with Python,Data Science,Intermediate,Python Basics,Video|Reading|Practical Projects,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+116,Data Visualization,Data Science,Intermediate,Data Analysis with Python,Video|Practical Projects,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+117,Machine Learning,Data Science,Advanced,Statistics,Video|Reading|Practical Projects,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+118,Deep Learning,Artificial Intelligence,Advanced,Machine Learning,Video|Reading|Practical Projects,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+119,Natural Language Processing,Artificial Intelligence,Advanced,Machine Learning,Video|Reading|Practical Projects,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+120,Computer Vision,Artificial Intelligence,Advanced,Machine Learning,Video|Practical Projects,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+121,Artificial Intelligence Basics,Artificial Intelligence,Beginner,Python Basics,Video|Reading|Interactive Exercises,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+122,Networking Fundamentals,Cybersecurity,Beginner,,Video|Reading|Interactive Exercises,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+123,Linux Fundamentals,Cybersecurity,Beginner,,Video|Reading|Practical Projects,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+124,Network Security,Cybersecurity,Intermediate,Networking Fundamentals,Video|Reading|Practical Projects,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+125,Ethical Hacking,Cybersecurity,Advanced,Network Security,Video|Practical Projects,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+126,Cryptography,Cybersecurity,Advanced,Network Security,Video|Reading|Interactive Exercises,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+127,Mobile Development Basics,Mobile Development,Beginner,,Video|Practical Projects,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0
+128,Flutter Development,Mobile Development,Intermediate,Mobile Development Basics,Video|Practical Projects,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+129,Firebase,Mobile Development,Intermediate,Mobile Development Basics,Video|Reading|Practical Projects,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+130,Mobile App Deployment,Mobile Development,Advanced,Flutter Development,Video|Practical Projects,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0
